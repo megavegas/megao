@@ -1,0 +1,341 @@
+msgid ""
+msgstr ""
+"Language: hi_IN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "A 301 redirect when a published product slug changes."
+msgstr ""
+
+msgid "A catalog check for short descriptions, missing images, alt text, SKU, and duplicate titles."
+msgstr ""
+
+msgid "AI crawlers"
+msgstr ""
+
+msgid "Activate the annual license first."
+msgstr ""
+
+msgid "Activate the annual license to use this screen."
+msgstr ""
+
+msgid "Active for this year"
+msgstr "इस वर्ष के लिए सक्रिय"
+
+msgid "Add breadcrumb structured data on product pages"
+msgstr ""
+
+msgid "Address"
+msgstr "पता"
+
+msgid "Allow search and training crawlers"
+msgstr ""
+
+msgid "Amount"
+msgstr "राशि"
+
+msgid "Annual license"
+msgstr "वार्षिक लाइसेंस"
+
+msgid "Annual license is active."
+msgstr "वार्षिक लाइसेंस सक्रिय है।"
+
+msgid "Another product uses the same search title."
+msgstr ""
+
+msgid "Block training crawlers and allow search crawlers"
+msgstr ""
+
+msgid "Canonical URL"
+msgstr ""
+
+msgid "Canonical URLs for filtered and sorted catalog pages."
+msgstr ""
+
+msgid "Catalog"
+msgstr "कैटलॉग"
+
+msgid "Catalog health"
+msgstr ""
+
+msgid "Catalog health audit"
+msgstr "कैटलॉग स्वास्थ्य जाँच"
+
+msgid "Category title template"
+msgstr ""
+
+msgid "Check payment"
+msgstr "भुगतान जाँचें"
+
+msgid "Check the currency, network, and address before you send. A mismatch can permanently lose the funds."
+msgstr "भेजने से पहले मुद्रा, नेटवर्क और पता जाँचें। मेल न खाने पर राशि हमेशा के लिए खो सकती है।"
+
+msgid "Checked %1$d products. %2$d issues."
+msgstr ""
+
+msgid "Checking the network…"
+msgstr "नेटवर्क जाँचा जा रहा है…"
+
+msgid "Checks the latest published products and lists fixes a manager can make."
+msgstr ""
+
+msgid "Companion mode beside %s"
+msgstr ""
+
+msgid "Copied"
+msgstr "कॉपी हो गया"
+
+msgid "Copy"
+msgstr "कॉपी"
+
+msgid "Default social image URL"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Destination URL"
+msgstr ""
+
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgid "Edit the search title and description without changing the product name shoppers see."
+msgstr ""
+
+msgid "Fill empty image alt text"
+msgstr ""
+
+msgid "Focus phrase"
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "Health"
+msgstr "स्वास्थ्य"
+
+msgid "Hide this product from search indexes"
+msgstr ""
+
+msgid "Home description"
+msgstr "होम विवरण"
+
+msgid "Home title"
+msgstr "होम शीर्षक"
+
+msgid "Issue"
+msgstr ""
+
+msgid "Keep cart, checkout, and account out of the index"
+msgstr ""
+
+msgid "Keep filtered and sorted catalog URLs out of the index"
+msgstr ""
+
+msgid "Keep out-of-stock products out of the index"
+msgstr ""
+
+msgid "Keep product tags out of the index"
+msgstr ""
+
+msgid "Keep search results out of the index"
+msgstr ""
+
+msgid "License"
+msgstr "लाइसेंस"
+
+msgid "Loading payment details…"
+msgstr ""
+
+msgid "Logo URL"
+msgstr ""
+
+msgid "Match product schema to the visible price and stock"
+msgstr ""
+
+msgid "MegaO"
+msgstr "MegaO"
+
+msgid "MegaO needs WooCommerce to be active."
+msgstr "MegaO के लिए WooCommerce सक्रिय होना चाहिए।"
+
+msgid "MegaO prints search data through WordPress theme hooks, so the active theme keeps its own layout."
+msgstr ""
+
+msgid "MegaO prints titles, social tags, and schema"
+msgstr ""
+
+msgid "MegaO search appearance"
+msgstr ""
+
+msgid "Old path"
+msgstr ""
+
+msgid "Open issues"
+msgstr ""
+
+msgid "Open license"
+msgstr ""
+
+msgid "Organization description"
+msgstr ""
+
+msgid "Organization name"
+msgstr "संगठन का नाम"
+
+msgid "Output mode"
+msgstr ""
+
+msgid "Paid until"
+msgstr "भुगतान की अंतिम तिथि"
+
+msgid "Payment required"
+msgstr "भुगतान आवश्यक"
+
+msgid "Product"
+msgstr "उत्पाद"
+
+msgid "Product description template"
+msgstr ""
+
+msgid "Product schema that repeats the visible price, currency, and stock."
+msgstr ""
+
+msgid "Product structured data"
+msgstr "उत्पाद संरचित डेटा"
+
+msgid "Product title template"
+msgstr ""
+
+msgid "Product, category, and page titles with a live search preview."
+msgstr ""
+
+msgid "Publish MegaO sitemaps"
+msgstr ""
+
+msgid "Publish llms.txt"
+msgstr ""
+
+msgid "Redirects"
+msgstr "रीडायरेक्ट"
+
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgid "Renew for another year"
+msgstr "एक और वर्ष के लिए नवीनीकरण"
+
+msgid "Run a health check"
+msgstr ""
+
+msgid "Run health check"
+msgstr "स्वास्थ्य जाँच चलाएँ"
+
+msgid "Save redirect"
+msgstr ""
+
+msgid "Save settings"
+msgstr "सेटिंग्स सहेजें"
+
+msgid "Saved redirects keep working if the annual license ends, so old product links still arrive."
+msgstr ""
+
+msgid "Search description"
+msgstr "खोज विवरण"
+
+msgid "Search title"
+msgstr "खोज शीर्षक"
+
+msgid "Search titles and descriptions"
+msgstr "खोज शीर्षक और विवरण"
+
+msgid "Send DOGE on BNB Smart Chain only. Native Dogecoin does not arrive at this address."
+msgstr "केवल BNB Smart Chain पर DOGE भेजें। मूल Dogecoin इस पते पर नहीं पहुँचता।"
+
+msgid "Send USDT on the Tron network only."
+msgstr "केवल Tron नेटवर्क पर USDT भेजें।"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Sitemaps for products, categories, pages, posts, and product images."
+msgstr ""
+
+msgid "Sitemaps, robots, and llms.txt"
+msgstr "साइटमैप, robots और llms.txt"
+
+msgid "Social previews"
+msgstr "सोशल पूर्वावलोकन"
+
+msgid "Store SEO"
+msgstr "स्टोर एसईओ"
+
+msgid "Store address"
+msgstr "स्टोर पता"
+
+msgid "Summary for llms.txt"
+msgstr ""
+
+msgid "Support email"
+msgstr "सहायता ईमेल"
+
+msgid "Support phone"
+msgstr "सहायता फ़ोन"
+
+msgid "Templates use %%title%%, %%sitename%%, %%sep%%, %%excerpt%%, %%sku%%, and %%price%%."
+msgstr ""
+
+msgid "The featured image has no alt text."
+msgstr ""
+
+msgid "The product has no SKU."
+msgstr ""
+
+msgid "The product has no featured image."
+msgstr ""
+
+msgid "The product has no price."
+msgstr ""
+
+msgid "The search description is shorter than 50 characters."
+msgstr ""
+
+msgid "The search title is shorter than 15 characters."
+msgstr ""
+
+msgid "The store SEO engine is 100 USD per year. Pay with USDT on Tron or DOGE on BNB Smart Chain."
+msgstr ""
+
+msgid "These fields are saved, and the storefront uses them after the annual license is active."
+msgstr ""
+
+msgid "Title separator"
+msgstr ""
+
+msgid "To"
+msgstr ""
+
+msgid "Transaction id"
+msgstr "लेनदेन आईडी"
+
+msgid "Twitter username"
+msgstr ""
+
+msgid "Updated alt text on %d images."
+msgstr ""
+
+msgid "What the engine covers"
+msgstr ""
+
+msgid "You cannot change redirects."
+msgstr ""
+
+msgid "You cannot manage MegaO."
+msgstr ""
+
+msgid "llms.txt generated from the store name, contact details, and catalog."
+msgstr ""
+
+msgid "robots.txt rules for cart, checkout, search, and catalog filters."
+msgstr ""
+

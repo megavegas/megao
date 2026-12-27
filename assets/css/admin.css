@@ -1,0 +1,30 @@
+.megao-wrap { max-width: 1080px; }
+.megao-lead { color: #50575e; font-size: 14px; max-width: 720px; }
+.megao-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
+.megao-card { display: block; background: #fff; border: 1px solid #dcdcde; border-radius: 10px; padding: 16px; text-decoration: none; color: #1d2327; }
+.megao-card span { display: block; color: #646970; margin-bottom: 6px; }
+.megao-card strong { font-size: 16px; }
+.megao-panel, .megao-license, .megao-form, .megao-snippet { background: #fff; border: 1px solid #dcdcde; border-radius: 10px; padding: 16px; margin-top: 16px; }
+.megao-list { margin: 0; padding-left: 18px; }
+.megao-list li { margin: 6px 0; }
+.megao-table { margin-top: 16px; }
+.megao-form label, .megao-license label { display: block; margin: 0 0 12px; font-weight: 600; }
+.megao-form input, .megao-form textarea, .megao-form select, .megao-license input { display: block; width: 100%; margin-top: 4px; font-weight: 400; }
+.megao-check { font-weight: 400 !important; }
+.megao-check input { width: auto; display: inline; margin-right: 6px; }
+.megao-actions { display: inline-block; margin: 0 8px 12px 0; }
+.megao-snippet strong { display: block; color: #1a0dab; font-size: 18px; font-weight: 500; }
+.megao-snippet span { display: block; color: #006621; margin: 2px 0 6px; }
+.megao-snippet p { margin: 0; color: #4d5156; }
+.megao-pay { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: start; }
+.megao-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+.megao-tabs button { border: 1px solid #c3c4c7; background: #f6f7f7; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.megao-tabs button.is-active { background: #1d2327; color: #fff; border-color: #1d2327; }
+.megao-warn { background: #fcf0e3; border-radius: 8px; padding: 10px 12px; }
+.megao-qr { width: 164px; height: 164px; }
+.megao-qr svg { width: 148px; height: 148px; display: block; }
+.megao-copy { margin-top: 6px; }
+.megao-status { margin-top: 12px; }
+@media (max-width: 782px) {
+  .megao-grid, .megao-pay { grid-template-columns: 1fr; }
+}
